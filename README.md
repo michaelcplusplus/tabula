@@ -7,7 +7,7 @@
 [![Languages](https://img.shields.io/badge/UI-EN%20%7C%20DE-455A64)](#12-supported-languages)
 [![License](https://img.shields.io/badge/Docs%20License-Apache--2.0-blue.svg)](LICENSE)
 
-This repository contains the **official user manual for Tabula**, a no-code, offline, relational personal database manager for Android inspired by HanDBase.
+This repository contains the **official user manual for Tabula**, a no-code, offline, relational personal database manager for Android.
 
 Design custom tables and forms directly on your device, link records across tables, build calculated formula fields (including sequential `PREV()` deltas), save filtered and sorted views with custom column layouts, import/export CSV and JSON packages, and back up your entire database—with **no cloud account required** and **no extra storage permissions**.
 
